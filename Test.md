@@ -8,4 +8,4 @@ The settings file looks like this:
   `"SearchEngineUrl": ""`  
 `}`  
 
-
+Another settings file will override the default if present, `application.json`. This file is ignored by git.
