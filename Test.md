@@ -1,0 +1,1 @@
+The test project depends on an `application.json` file
