@@ -4,7 +4,10 @@ Google Maps, Places, Translate and Search is supported, and all follow the same 
 
 
 `var request = new GeocodingRequest 
+
 { 
+
     Address = "285 Bedford Ave, Brooklyn, NY 11211, USA" 
 };`
+
 `var result = GoogleMaps.Geocode.Query(request);`
