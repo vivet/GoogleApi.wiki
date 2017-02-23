@@ -7,4 +7,8 @@ Below is a simple geocoding example:
 `{`  
 `Address = "my address"`  
 `};`  
-`var result = GoogleMaps.Geocode.Query(request);`
+`var result = GoogleMaps.Geocode.Query(request);`  
+
+Most request are as easy as the above, and all properties are documented from Googles online documentation.  
+
+Enjoy!
