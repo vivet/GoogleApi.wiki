@@ -1,4 +1,4 @@
-Using the different Google Api's is easy.  
+Using the different GoogleApi is easy.  
 Google Maps, Places, Translate and Search is supported, and all follow the same pattern of usage.  
 
 Below is a simple geocoding example:  
