@@ -3,7 +3,7 @@ Google Maps, Places, Translate and Search is supported, and all follow the same 
 Below is a simple geocoding example:  
 
 `var request = new GeocodingRequest`  
-`{`  
-     `Address = "my address"`  
-`};`  
+     `{`  
+        `Address = "my address"`  
+     `};`  
 `var result = GoogleMaps.Geocode.Query(request);`  
