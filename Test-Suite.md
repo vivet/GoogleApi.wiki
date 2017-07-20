@@ -7,6 +7,8 @@ The settings are loaded during test fixture setup, and accessible by all test im
 The settings file looks like this (json):  
 `{`  
   `"ApiKey": "",`  
+  `"CryptoKey": "",`  
+  `"ClientId": "",`  
   `"SearchEngineId": "",`  
   `"SearchEngineUrl": ""`  
 `}`  
