@@ -5,10 +5,11 @@ The test project stores settings related to your Google subscription (free or pa
 
 The settings are loaded during test fixture setup, and accessible by all test implementations.  
 The settings file looks like this (json):  
-`{`  
-  `"ApiKey": "",`  
-  `"CryptoKey": "",`  
-  `"ClientId": "",`  
-  `"SearchEngineId": "",`  
-  `"SearchEngineUrl": ""`  
-`}`  
+```json
+{ 
+  "ApiKey": "",
+  "CryptoKey": "",
+  "ClientId": "",
+  "SearchEngineId": "",
+}
+```  
