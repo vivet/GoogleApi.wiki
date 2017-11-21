@@ -1,6 +1,6 @@
 Using GoogleApi is easy.  
-
 Google Maps, Places, Translate and Search are supported, and all follow the same pattern of usage.  
+
 Below is a simple geocoding example:  
 
 ```csharp
